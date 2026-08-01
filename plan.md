@@ -2,7 +2,7 @@
 
 ## Context
 
-ScholarPath's roadmap originally called for building a Pinecone vector index seeded by bulk-ingesting ~5k-50k paper abstracts (`scripts/ingest.ts`, currently a stub) before the uniqueness-scoring feature could work. During planning we found a better fit: search arXiv + Semantic Scholar live, per query, and use Pinecone's **standalone embedding API** (`pc.inference.embed()`) directly — no index, no ingestion job, no corpus staleness. This plan builds that instead: the first real feature behind the dashboard's "Uniqueness score" card (currently a "Coming soon" placeholder), and the first Server Action in the app.
+IdeaForge's roadmap originally called for building a Pinecone vector index seeded by bulk-ingesting ~5k-50k paper abstracts (`scripts/ingest.ts`, currently a stub) before the uniqueness-scoring feature could work. During planning we found a better fit: search arXiv + Semantic Scholar live, per query, and use Pinecone's **standalone embedding API** (`pc.inference.embed()`) directly — no index, no ingestion job, no corpus staleness. This plan builds that instead: the first real feature behind the dashboard's "Uniqueness score" card (currently a "Coming soon" placeholder), and the first Server Action in the app.
 
 The `uniquenessScore = 100 − avg(top-5 cosine similarity) × 100` formula and the green/yellow/red (≥70 / 40-69 / <40) buckets are already documented in README.md/ARCHITECTURE.md and stay exactly as-is — only the *retrieval mechanism* changes.
 

@@ -5,7 +5,7 @@ import "./globals.css";
 const hankenGrotesk = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-hanken-grotesk" });
 
 export const metadata: Metadata = {
-  title: "ScholarPath",
+  title: "IdeaForge",
   description:
     "AI research co-pilot for students — uniqueness scoring, conference matching, and paper coaching.",
 };

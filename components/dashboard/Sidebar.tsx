@@ -67,7 +67,7 @@ function Brand() {
       <div className="flex h-7 w-7 items-center justify-center rounded-md bg-[hsl(var(--accent))]/15">
         <GraduationCap className="h-4 w-4 text-[hsl(var(--accent))]" />
       </div>
-      <span className="text-sm font-medium tracking-wide text-foreground">ScholarPath</span>
+      <span className="text-sm font-medium tracking-wide text-foreground">IdeaForge</span>
     </div>
   );
 }

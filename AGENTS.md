@@ -4,7 +4,7 @@ Guidance for AI coding agents (Cursor, Codex CLI, Aider, Claude Code, etc.) work
 
 ## Project
 
-ScholarPath is an AI research co-pilot for students — uniqueness scoring, conference matching, outline building, section coaching, submission readiness checks, and deadline reminders.
+IdeaForge is an AI research co-pilot for students — uniqueness scoring, conference matching, outline building, section coaching, submission readiness checks, and deadline reminders.
 
 ```
 2-sentence idea

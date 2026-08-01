@@ -30,6 +30,6 @@ export function resolveComposioUserId(supabaseUserId: string): string {
 }
 
 /** CLI / smoke-test override — prefer COMPOSIO_USER_ID when set. */
-export function resolveComposioUserIdForScripts(fallback = "scholarpath-dev"): string {
+export function resolveComposioUserIdForScripts(fallback = "ideaforge-dev"): string {
   return env.composioUserId ?? fallback;
 }

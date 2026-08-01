@@ -5,7 +5,7 @@ import { BlurText } from "@/components/marketing/BlurText";
 const TESTIMONIALS = [
   {
     quote:
-      "I would've spent a month on an idea that overlapped 80% with a paper from 2019. ScholarPath caught it before I wrote a single page.",
+      "I would've spent a month on an idea that overlapped 80% with a paper from 2019. IdeaForge caught it before I wrote a single page.",
     name: "Aiden Cole",
     role: "CS Senior, Crestview Institute of Technology",
   },

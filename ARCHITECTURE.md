@@ -1,6 +1,6 @@
 # Architecture
 
-Technical overview of how ScholarPath is built. See [README.md](README.md) for the product pitch and setup steps, and [CLAUDE.md](CLAUDE.md) / [AGENTS.md](AGENTS.md) for AI-agent working notes.
+Technical overview of how IdeaForge is built. See [README.md](README.md) for the product pitch and setup steps, and [CLAUDE.md](CLAUDE.md) / [AGENTS.md](AGENTS.md) for AI-agent working notes.
 
 ## System overview
 
@@ -133,7 +133,7 @@ scripts/
   test-composio-reminders.ts   CLI smoke test for the Composio Gmail/Calendar reminder flow
 
 UI-Reference/                  A separate, gitignored Next.js project used only as a visual/structural design
-                                reference — not part of the ScholarPath app and never imported from it.
+                                reference — not part of the IdeaForge app and never imported from it.
 ```
 
 ## Rendering model

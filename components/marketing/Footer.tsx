@@ -14,7 +14,7 @@ export function Footer() {
       <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-6 sm:flex-row">
         <Link href="/" className="flex items-center gap-2 text-foreground">
           <GraduationCap className="h-4 w-4 text-[hsl(var(--accent))]" />
-          <span className="font-medium">ScholarPath</span>
+          <span className="font-medium">IdeaForge</span>
         </Link>
         <div className="flex flex-wrap items-center justify-center gap-6 text-sm text-muted-foreground">
           {LINKS.map((link) => (

@@ -13,7 +13,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { GmailLogo, GoogleCalendarLogo } from "@/components/icons/AppLogos";
 
-const POPUP_NAME = "scholarpath_composio_oauth";
+const POPUP_NAME = "ideaforge_composio_oauth";
 
 const TOOLKIT_LOGO: Record<ComposioToolkit, typeof GmailLogo> = {
   gmail: GmailLogo,
@@ -116,7 +116,7 @@ export function IntegrationsPanel({ initial }: { initial: ConnectionsData }) {
         )}
         <p className="mt-2 text-xs text-muted-foreground">
           Your connection is saved under Composio user{" "}
-          <code className="text-foreground">{data.composioUserId}</code> (your ScholarPath account
+          <code className="text-foreground">{data.composioUserId}</code> (your IdeaForge account
           id — no manual setup needed).
         </p>
       </Card>

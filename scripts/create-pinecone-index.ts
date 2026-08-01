@@ -1,5 +1,5 @@
 /**
- * Create the ScholarPath Pinecone integrated-embedding index (Phase 0).
+ * Create the IdeaForge Pinecone integrated-embedding index (Phase 0).
  * Run with: npm run create-index
  *
  * Uses Pinecone's integrated inference: text goes in, embeddings come out server-side,
@@ -8,7 +8,7 @@
 
 import { Pinecone } from "@pinecone-database/pinecone";
 
-const INDEX_NAME = process.env.PINECONE_INDEX ?? "scholarpath-abstracts";
+const INDEX_NAME = process.env.PINECONE_INDEX ?? "ideaforge-abstracts";
 const EMBED_MODEL = process.env.PINECONE_EMBED_MODEL ?? "llama-text-embed-v2";
 const DIMENSION = Number(process.env.PINECONE_DIMENSIONS ?? "1024");
 const METRIC = "cosine" as const;

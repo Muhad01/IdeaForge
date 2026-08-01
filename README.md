@@ -1,17 +1,17 @@
-# ScholarPath
+# IdeaForge
 
 An AI research co-pilot that walks a student from a raw research idea to a submitted paper — uniqueness scoring, conference matching, outline building, section coaching, submission readiness checks, and deadline reminders, all in one place.
 
 ### Demo
 
-[![ScholarPath demo — click to play](https://github.com/user-attachments/assets/0a6d2e41-eeb9-4543-9542-52d6f8f803c3)](https://github.com/nabighasafdar/ScholarPath/blob/main/video/scholarpath.mp4)
+[![IdeaForge demo — click to play](https://github.com/user-attachments/assets/0a6d2e41-eeb9-4543-9542-52d6f8f803c3)](video/ideaforge.mp4)
 
 <img width="1470" height="834" alt="image" src="https://github.com/user-attachments/assets/0a6d2e41-eeb9-4543-9542-52d6f8f803c3" />
 <img width="1463" height="758" alt="image" src="https://github.com/user-attachments/assets/6611c63f-72b3-4b5f-86d6-bf284c7023e5" />
 
 ## What we're building
 
-Students and early-career researchers (especially undergrads doing a Final Year Project or first-time authors) run into the same wall over and over: they have an idea, but no way to tell if it's actually novel, no idea which venue would realistically accept it, and no structured help turning it into a submittable paper. Advisors are stretched thin, and generic AI chat tools don't know the literature or the submission process. ScholarPath is a focused tool for that exact gap — not a general writing assistant, a pipeline that mirrors how a paper actually gets from idea to submission:
+Students and early-career researchers (especially undergrads doing a Final Year Project or first-time authors) run into the same wall over and over: they have an idea, but no way to tell if it's actually novel, no idea which venue would realistically accept it, and no structured help turning it into a submittable paper. Advisors are stretched thin, and generic AI chat tools don't know the literature or the submission process. IdeaForge is a focused tool for that exact gap — not a general writing assistant, a pipeline that mirrors how a paper actually gets from idea to submission:
 
 1. **Uniqueness scoring** — paste a 2-sentence research idea and get a score against real published abstracts, with a plain-language explanation of what overlaps with existing work and what's actually novel. This is the entry point: if the idea isn't unique enough, nothing downstream matters yet.
 2. **Iteration loop** — refine the idea based on the explanation and re-score, until it clears a publish-worthy threshold. The tool is deliberately built around iterate-then-advance, not a one-shot verdict.
@@ -78,7 +78,7 @@ Paper drafts are stored as text in Postgres (no file Storage required for MVP).
 ### 1. Install
 
 ```bash
-cd ScholarPath
+cd IdeaForge
 npm install
 cp .env.example .env.local
 ```
@@ -101,7 +101,7 @@ Create a **Serverless** index with integrated embedding:
 
 | Setting | Value |
 |---------|--------|
-| Name | `scholarpath-abstracts` |
+| Name | `ideaforge-abstracts` |
 | Model | `llama-text-embed-v2` |
 | Dimension | `1024` |
 | Metric | `cosine` |
@@ -111,8 +111,8 @@ Create a **Serverless** index with integrated embedding:
 
 ```bash
 PINECONE_API_KEY=pcsk_...
-PINECONE_INDEX=scholarpath-abstracts
-PINECONE_HOST=https://scholarpath-abstracts-xxxxx.svc....pinecone.io
+PINECONE_INDEX=ideaforge-abstracts
+PINECONE_HOST=https://ideaforge-abstracts-xxxxx.svc....pinecone.io
 ```
 
 Uniqueness scoring itself uses standalone `inference.embed()` calls (idea + live-search candidates), not this index — the index exists for an optional future bulk-corpus workflow (`scripts/ingest.ts`).

@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-ScholarPath is an AI research co-pilot for students — uniqueness scoring, conference matching, outline building, section coaching, submission readiness checks, and deadline reminders.
+IdeaForge is an AI research co-pilot for students — uniqueness scoring, conference matching, outline building, section coaching, submission readiness checks, and deadline reminders.
 
 ```
 2-sentence idea

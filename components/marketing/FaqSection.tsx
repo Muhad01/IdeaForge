@@ -10,7 +10,7 @@ import { BlurText } from "@/components/marketing/BlurText";
 const FAQS = [
   {
     id: "free",
-    question: "Is ScholarPath free right now?",
+    question: "Is IdeaForge free right now?",
     answer:
       "Yes. Billing isn't built yet — everything is free while the product is early, starting with uniqueness scoring.",
   },

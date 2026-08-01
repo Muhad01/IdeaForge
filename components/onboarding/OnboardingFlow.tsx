@@ -73,7 +73,7 @@ export function OnboardingFlow({
         {step === 1 ? (
           <div className="text-center">
             <p className="text-xs uppercase tracking-wide text-muted-foreground">
-              Welcome to ScholarPath
+              Welcome to IdeaForge
             </p>
             <h1 className="mt-3 text-balance text-3xl font-normal tracking-tight text-foreground md:text-4xl">
               Know if your idea is worth writing — before you write it.

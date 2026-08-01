@@ -1,4 +1,4 @@
--- ScholarPath Postgres schema (see ARCHITECTURE.md + lib/action-result.ts)
+-- IdeaForge Postgres schema (see ARCHITECTURE.md + lib/action-result.ts)
 -- Run in Supabase Dashboard → SQL Editor → New query → Run
 --
 -- Fresh install: run this file only.

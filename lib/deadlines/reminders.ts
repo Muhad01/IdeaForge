@@ -63,13 +63,13 @@ async function createCalendarEvent(input: {
       userId: input.userId,
       dangerouslySkipVersionCheck: true,
       arguments: {
-        summary: `ScholarPath · ${input.slot.label}`,
+        summary: `IdeaForge · ${input.slot.label}`,
         description: [
           `Venue: ${input.venueName}`,
           `Submission deadline: ${input.deadline}`,
           `Paper: ${input.ideaSnippet}`,
           "",
-          "Automated reminder from ScholarPath deadline tracking.",
+          "Automated reminder from IdeaForge deadline tracking.",
         ].join("\n"),
         start_datetime: input.slot.startDatetime,
         timezone: env.composioTimezone,
@@ -183,7 +183,7 @@ export async function scheduleDeadlineReminders(input: {
   }
 
   const lines = [
-    `ScholarPath scheduled deadline reminders for ${input.venueName} (deadline ${input.deadline}).`,
+    `IdeaForge scheduled deadline reminders for ${input.venueName} (deadline ${input.deadline}).`,
     "",
     "You will get a Gmail + Calendar nudge 1 day before each milestone and on the milestone day:",
     ...scheduled.map((s) => `• ${s.date} — ${s.label}`),
@@ -192,7 +192,7 @@ export async function scheduleDeadlineReminders(input: {
       : "",
     errors.length ? `\nSome calendar events failed:\n${errors.map((e) => `• ${e}`).join("\n")}` : "",
     "",
-    "Open ScholarPath → Deadlines to mark milestones done as you complete them.",
+    "Open IdeaForge → Deadlines to mark milestones done as you complete them.",
   ].filter(Boolean);
 
   let confirmationEmailSent = false;
@@ -200,7 +200,7 @@ export async function scheduleDeadlineReminders(input: {
     const mail = await sendGmail({
       userId: composioUserId,
       to: input.recipientEmail,
-      subject: `ScholarPath reminders set · ${input.venueName} · ${input.deadline}`,
+      subject: `IdeaForge reminders set · ${input.venueName} · ${input.deadline}`,
       body: lines.join("\n"),
     });
     if (mail.ok) {
@@ -244,7 +244,7 @@ export async function sendDueReminderEmails(input: {
     const mail = await sendGmail({
       userId: composioUserId,
       to: input.recipientEmail,
-      subject: `ScholarPath reminder · ${slot.label}`,
+      subject: `IdeaForge reminder · ${slot.label}`,
       body: [
         slot.label,
         "",
@@ -254,7 +254,7 @@ export async function sendDueReminderEmails(input: {
         "",
         slot.kind === "day_before"
           ? "This is your 1-day-before heads-up for this milestone."
-          : "This milestone is due today — open ScholarPath → Deadlines to work it and mark it done.",
+          : "This milestone is due today — open IdeaForge → Deadlines to work it and mark it done.",
       ].join("\n"),
     });
 

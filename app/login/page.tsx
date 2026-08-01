@@ -25,11 +25,11 @@ export default async function LoginPage({
         <div className="flex flex-col items-center gap-6 text-center">
           <Link href="/" className="flex items-center gap-2 text-foreground">
             <GraduationCap className="h-5 w-5 text-[hsl(var(--accent))]" />
-            <span className="font-medium tracking-tight">ScholarPath</span>
+            <span className="font-medium tracking-tight">IdeaForge</span>
           </Link>
           <div>
             <h1 className="text-3xl font-bold tracking-tight text-foreground">
-              Sign in to ScholarPath
+              Sign in to IdeaForge
             </h1>
             <p className="mt-2 text-sm text-muted-foreground">
               Don&apos;t have an account?{" "}

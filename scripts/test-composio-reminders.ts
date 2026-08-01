@@ -38,10 +38,10 @@ function plusMinutesLocalIso(minutesFromNow: number): string {
 
 async function main() {
   const apiKey = required("COMPOSIO_API_KEY");
-  const userId = process.env.COMPOSIO_USER_ID?.trim() || "scholarpath-dev";
+  const userId = process.env.COMPOSIO_USER_ID?.trim() || "ideaforge-dev";
   if (!process.env.COMPOSIO_USER_ID?.trim()) {
     console.warn(
-      "COMPOSIO_USER_ID not set — using scholarpath-dev. Prefer connecting via Settings in the app (uses your Supabase user id)."
+      "COMPOSIO_USER_ID not set — using ideaforge-dev. Prefer connecting via Settings in the app (uses your Supabase user id)."
     );
   }
   const testEmail = required("COMPOSIO_TEST_EMAIL");
@@ -65,9 +65,9 @@ async function main() {
       dangerouslySkipVersionCheck: true,
       arguments: {
         recipient_email: testEmail,
-        subject: `[ScholarPath] Composio Gmail test ${stamp}`,
+        subject: `[IdeaForge] Composio Gmail test ${stamp}`,
         body: [
-          "This is a ScholarPath smoke test.",
+          "This is a IdeaForge smoke test.",
           "If you received this, Gmail via Composio is working.",
           "",
           `Sent at: ${stamp}`,
@@ -95,8 +95,8 @@ async function main() {
       userId,
       dangerouslySkipVersionCheck: true,
       arguments: {
-        summary: `[ScholarPath] Composio Calendar test ${stamp.slice(0, 19)}`,
-        description: "ScholarPath smoke test — safe to delete.",
+        summary: `[IdeaForge] Composio Calendar test ${stamp.slice(0, 19)}`,
+        description: "IdeaForge smoke test — safe to delete.",
         start_datetime: start,
         timezone,
         event_duration_minutes: 30,

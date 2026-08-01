@@ -13,7 +13,7 @@ export function Nav({ signedIn }: { signedIn: boolean }) {
       <div className="grid w-full grid-cols-[auto_1fr_auto] items-center gap-4">
         <Link href="/" className="flex items-center gap-2 text-foreground">
           <GraduationCap className="h-5 w-5 text-[hsl(var(--accent))]" />
-          <span className="font-medium tracking-tight">ScholarPath</span>
+          <span className="font-medium tracking-tight">IdeaForge</span>
         </Link>
 
         <div className="hidden items-center justify-center gap-8 text-sm text-muted-foreground sm:flex">
